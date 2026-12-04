@@ -7,7 +7,7 @@ directly on the proxy, with distribution packages only.</p>
 
 ---
 
-- Runs on the proxy itself (Ubuntu 24.04 / HAProxy 2.8 tested; Debian-based systems with HAProxy ≥ 2.6 should work).
+- Runs on the proxy itself (tested on Ubuntu 24.04 / HAProxy 2.8 / OpenSSL 3.0 and Ubuntu 26.04 / HAProxy 3.2 / OpenSSL 3.5; Debian-based systems with HAProxy ≥ 2.6 should work).
 - Python 3 + Flask + gunicorn from the distribution – no pip, no containers, no external web resources.
 - Sign-in with **Microsoft Entra ID** (single-tenant app registration, optional per-server app role).
 - Every change is **validated (`haproxy -c`) → shown as a diff → applied with backup**, and rolled back automatically
